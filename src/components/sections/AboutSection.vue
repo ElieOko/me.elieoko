@@ -24,7 +24,7 @@
         </p>
         <ul class="facts">
           <li>
-            <strong>04</strong>
+            <strong>06</strong>
             <span>Produits en production</span>
           </li>
           <li>
@@ -32,8 +32,8 @@
             <span>Basé à Kinshasa</span>
           </li>
           <li>
-            <strong>3D</strong>
-            <span>Identité visuelle studio</span>
+            <strong>Stack</strong>
+            <span>Web, mobile et API</span>
           </li>
         </ul>
       </div>

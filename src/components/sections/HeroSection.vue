@@ -30,9 +30,6 @@
             Voir les projets
             <i class="fas fa-arrow-right"></i>
           </button>
-          <button class="btn btn-secondary" @click="go('#studio')">
-            Studio 3D
-          </button>
           <a
             class="btn btn-secondary"
             href="https://github.com/ElieOko"

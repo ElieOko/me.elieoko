@@ -2,7 +2,7 @@
   <section id="expertise" class="section expertise">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">03</span>
+        <span class="section-number">02</span>
         <p class="section-eyebrow">Compétences</p>
         <p>
           Les domaines que je pratique au quotidien et ceux que j’approfondis

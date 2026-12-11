@@ -11,8 +11,9 @@
 
       <nav class="footer-nav">
         <a href="#home">Accueil</a>
+        <a href="#about">Profil</a>
+        <a href="#studio">Studio</a>
         <a href="#projects">Projets</a>
-        <a href="#expertise">Expertise</a>
         <a href="#veille">Veille</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -38,11 +39,11 @@ const year = new Date().getFullYear()
 
 <style scoped>
 .footer {
-  background: #211c18;
-  color: rgba(255, 250, 241, 0.72);
+  background: #080706;
+  color: rgba(244, 238, 228, 0.62);
   padding: 3.4rem 0 1.6rem;
   margin-top: auto;
-  border-top: 6px solid var(--accent);
+  border-top: 1px solid var(--line);
 }
 
 .footer-inner {
@@ -52,7 +53,7 @@ const year = new Date().getFullYear()
   gap: 2rem;
   flex-wrap: wrap;
   padding-bottom: 2rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--line);
 }
 
 .footer-brand {
@@ -66,17 +67,16 @@ const year = new Date().getFullYear()
   height: 40px;
   display: grid;
   place-items: center;
-  background: var(--paper-elevated);
+  border: 1px solid var(--line-strong);
   color: var(--accent);
   font-family: var(--font-display);
-  font-weight: 900;
-  font-size: 0.85rem;
-  border-radius: 50%;
+  font-weight: 800;
+  font-size: 0.78rem;
 }
 
 .footer-brand strong {
   display: block;
-  color: var(--paper-elevated);
+  color: var(--ink);
   font-family: var(--font-display);
   font-size: 1.08rem;
   letter-spacing: -0.04em;
@@ -85,7 +85,7 @@ const year = new Date().getFullYear()
 .footer-brand p {
   margin: 0;
   font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--muted);
 }
 
 .footer-nav {
@@ -95,13 +95,13 @@ const year = new Date().getFullYear()
 }
 
 .footer-nav a {
-  color: rgba(255, 250, 241, 0.72);
+  color: var(--muted);
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .footer-nav a:hover {
-  color: var(--paper-elevated);
+  color: var(--ink);
 }
 
 .footer-social {
@@ -114,16 +114,15 @@ const year = new Date().getFullYear()
   height: 40px;
   display: grid;
   place-items: center;
-  border-radius: 50%;
-  background: rgba(255, 250, 241, 0.08);
-  color: var(--paper-elevated);
+  border: 1px solid var(--line);
+  color: var(--ink);
   font-size: 1.1rem;
-  transition: background 0.2s var(--ease);
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
 }
 
 .footer-social a:hover {
-  background: var(--accent);
-  color: #fff;
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .footer-copy {
@@ -133,7 +132,7 @@ const year = new Date().getFullYear()
 .footer-copy p {
   margin: 0;
   font-size: 0.85rem;
-  color: rgba(255, 250, 241, 0.45);
+  color: rgba(244, 238, 228, 0.38);
 }
 
 @media (max-width: 640px) {

@@ -2,7 +2,7 @@
   <section id="expertise" class="section expertise">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">02</span>
+        <span class="section-number">03</span>
         <p class="section-eyebrow">Compétences</p>
         <p>
           Les domaines que je pratique au quotidien et ceux que j’approfondis
@@ -48,7 +48,7 @@ const areas = [
     tech: ['Spring Boot', 'Laravel', 'Node.js', 'Kotlin'],
   },
   {
-    title: 'Applications web & mobile',
+    title: 'Web & applications mobiles',
     icon: 'fas fa-mobile-screen-button',
     description:
       'Interfaces claires et apps natives pour back-offices, SaaS et usage terrain.',
@@ -72,6 +72,11 @@ const areas = [
 </script>
 
 <style scoped>
+.expertise {
+  background: var(--paper-alt);
+  border-top: 1px solid var(--line);
+}
+
 .expertise-header {
   margin-bottom: 2.7rem;
   max-width: 46rem;
@@ -79,39 +84,38 @@ const areas = [
 
 .expertise-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 0;
-  border-top: 1px solid var(--line);
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
 }
 
 .expertise-item {
   display: grid;
-  grid-template-columns: 58px 1fr;
-  gap: 1.25rem;
-  padding: 1.45rem 0;
-  border-bottom: 1px solid var(--line);
+  grid-template-columns: 52px 1fr;
+  gap: 1.1rem;
+  padding: 1.4rem 1.3rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  min-height: 100%;
 }
 
 .expertise-icon {
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   display: grid;
   place-items: center;
-  background: var(--paper-elevated);
   border: 1px solid var(--line-strong);
   color: var(--accent);
-  border-radius: 50%;
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 
 .expertise-item h3 {
-  font-size: 1.28rem;
-  margin-bottom: 0.6rem;
+  font-size: 1.18rem;
+  margin-bottom: 0.5rem;
 }
 
 .expertise-item p {
-  font-size: 0.98rem;
-  margin-bottom: 1.15rem;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
   line-height: 1.55;
 }
 
@@ -123,16 +127,19 @@ const areas = [
 }
 
 .expertise-item li {
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 0.74rem;
+  font-weight: 550;
   color: var(--ink-soft);
   border: 1px solid var(--line);
-  padding: 0.25rem 0.55rem;
+  padding: 0.22rem 0.5rem;
   border-radius: 999px;
-  background: rgba(255, 250, 241, 0.56);
 }
 
 @media (max-width: 700px) {
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
   .expertise-item {
     grid-template-columns: 1fr;
   }

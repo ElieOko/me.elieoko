@@ -2,8 +2,11 @@
   <nav class="nav" :class="{ scrolled: isScrolled }">
     <div class="nav-inner container">
       <a href="#home" class="brand" @click.prevent="scrollTo('#home')">
-        <span class="brand-name">Elie Oko</span>
-        <span class="brand-subtitle">Software notes</span>
+        <span class="brand-mark">EO</span>
+        <span class="brand-text">
+          <span class="brand-name">Elie Oko</span>
+          <span class="brand-subtitle">Ingénieur logiciel</span>
+        </span>
       </a>
 
       <div class="nav-links">
@@ -68,6 +71,8 @@ const active = ref('home')
 
 const links = [
   { label: 'Accueil', href: '#home' },
+  { label: 'Profil', href: '#about' },
+  { label: 'Studio', href: '#studio' },
   { label: 'Projets', href: '#projects' },
   { label: 'Expertise', href: '#expertise' },
   { label: 'Veille', href: '#veille' },
@@ -104,18 +109,18 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   left: 0;
   right: 0;
   z-index: 100;
-  padding: 0.95rem 0;
-  background: rgba(255, 250, 241, 0.86);
-  border-bottom: 1px solid rgba(55, 44, 35, 0.1);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  transition: background 0.3s var(--ease), box-shadow 0.3s var(--ease), padding 0.3s var(--ease);
+  padding: 0.9rem 0;
+  background: rgba(11, 10, 9, 0.55);
+  border-bottom: 1px solid transparent;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: background 0.3s var(--ease), border-color 0.3s var(--ease), padding 0.3s var(--ease);
 }
 
 .nav.scrolled {
-  background: rgba(255, 250, 241, 0.95);
-  box-shadow: 0 10px 28px rgba(65, 42, 24, 0.08);
-  padding: 0.68rem 0;
+  background: rgba(11, 10, 9, 0.88);
+  border-bottom-color: var(--line);
+  padding: 0.62rem 0;
 }
 
 .nav-inner {
@@ -127,9 +132,8 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
 
 .brand {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.12rem;
+  align-items: center;
+  gap: 0.7rem;
   color: var(--ink);
   text-decoration: none;
 }
@@ -138,32 +142,51 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   color: var(--ink);
 }
 
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+}
+
 .brand-name {
   font-family: var(--font-display);
-  font-weight: 900;
-  font-size: 1.18rem;
-  letter-spacing: -0.05em;
+  font-weight: 750;
+  font-size: 1.02rem;
+  letter-spacing: -0.04em;
   line-height: 1;
 }
 
 .brand-subtitle {
-  color: var(--accent);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
   line-height: 1;
   text-transform: uppercase;
 }
 
 .nav-links {
   display: flex;
-  gap: 1.45rem;
+  gap: 1.05rem;
 }
 
 .nav-link {
   color: var(--muted);
-  font-size: 0.91rem;
-  font-weight: 700;
+  font-size: 0.88rem;
+  font-weight: 500;
   text-decoration: none;
   position: relative;
   padding: 0.25rem 0;
@@ -180,9 +203,8 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   left: 0;
   right: 0;
   bottom: -6px;
-  height: 2px;
+  height: 1px;
   background: var(--accent);
-  border-radius: 1px;
 }
 
 .nav-actions {
@@ -196,33 +218,31 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   height: 36px;
   display: grid;
   place-items: center;
-  border-radius: 50%;
   color: var(--ink);
   font-size: 1.15rem;
-  transition: background 0.2s var(--ease);
+  transition: color 0.2s var(--ease);
 }
 
 .github-link:hover {
-  background: var(--accent-soft);
   color: var(--accent);
 }
 
 .nav-cta {
-  border: 1.5px solid var(--accent);
+  border: 1px solid var(--accent);
   border-radius: 999px;
   background: transparent;
   color: var(--accent);
   cursor: pointer;
   font-family: var(--font-body);
-  font-size: 0.86rem;
-  font-weight: 800;
+  font-size: 0.84rem;
+  font-weight: 650;
   padding: 0.48rem 1rem;
   transition: background 0.2s var(--ease), color 0.2s var(--ease), transform 0.2s var(--ease);
 }
 
 .nav-cta:hover {
   background: var(--accent);
-  color: #fff;
+  color: #16120d;
   transform: translateY(-1px);
 }
 
@@ -256,7 +276,7 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   display: none;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 1080px) {
   .nav-links,
   .nav-cta,
   .github-link {
@@ -281,18 +301,20 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
   }
 
   .mobile-panel.open {
-    max-height: 360px;
+    max-height: min(80vh, 640px);
+    overflow-y: auto;
     opacity: 1;
   }
 
   .mobile-panel a {
     padding: 0.85rem 0;
     color: var(--ink);
-    font-weight: 700;
+    font-weight: 600;
     border-bottom: 1px solid var(--line);
   }
 
   .mobile-cta {
+    display: inline-flex;
     width: fit-content;
     margin-top: 0.75rem;
   }

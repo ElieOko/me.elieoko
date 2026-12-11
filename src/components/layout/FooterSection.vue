@@ -12,7 +12,6 @@
       <nav class="footer-nav">
         <a href="#home">Accueil</a>
         <a href="#about">Profil</a>
-        <a href="#studio">Studio</a>
         <a href="#projects">Projets</a>
         <a href="#veille">Veille</a>
         <a href="#contact">Contact</a>

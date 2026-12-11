@@ -2,7 +2,7 @@
   <section id="projects" class="section projects">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">02</span>
+        <span class="section-number">01</span>
         <p class="section-eyebrow">En production</p>
         <p>
           Une sélection de produits utilisés au quotidien, présentés comme des
@@ -27,7 +27,7 @@
             class="project"
             :class="{ featured: index === 0 }"
           >
-            <div class="project-index">0{{ index + 1 }}</div>
+            <div class="project-index">{{ String(index + 1).padStart(2, '0') }}</div>
             <div class="project-body">
               <div class="project-meta">
                 <span class="project-type">{{ project.type }}</span>
@@ -94,6 +94,26 @@ const projects: Project[] = [
       'Solution de messagerie et de communication déployée en production — expérience native et services associés.',
     tags: ['Mobile', 'Kotlin', 'Production'],
     live: 'https://baruaofficiel.com/',
+  },
+  {
+    id: 'lawapp',
+    name: 'LawApp',
+    type: 'Plateforme web',
+    status: 'Prod',
+    description:
+      'Plateforme d’évaluations en ligne et d’apprentissage du droit : création d’épreuves (QCM, TP, devoirs), surveillance anti-triche, résultats exportables et capsules juridiques ludiques — pour enseignants, étudiants et formateurs.',
+    tags: ['Web', 'Éducation', 'Production'],
+    live: 'https://lawapp50.com/',
+  },
+  {
+    id: 'vehnixauto',
+    name: 'VehnixAuto',
+    type: 'Marketplace web',
+    status: 'Prod',
+    description:
+      'Marketplace automobile en RDC : véhicules, motos, pièces, locations et trocs. Annonces, messagerie vendeur et lexique des pièces — conçue pour particuliers, garages et acheteurs locaux.',
+    tags: ['Web', 'Marketplace', 'Production'],
+    live: 'https://www.vehnixauto.com/',
   },
   {
     id: 'casanayo',

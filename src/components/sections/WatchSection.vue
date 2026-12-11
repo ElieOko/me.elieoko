@@ -2,7 +2,7 @@
   <section id="veille" class="section veille">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">04</span>
+        <span class="section-number">03</span>
         <p class="section-eyebrow">Veille technologique</p>
         <p>
           Une bibliothèque personnelle pour rester proche des pratiques qui

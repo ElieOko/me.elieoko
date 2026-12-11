@@ -2,7 +2,7 @@
   <section id="contact" class="section contact">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">05</span>
+        <span class="section-number">04</span>
         <p class="section-eyebrow">Contact</p>
         <p>
           Pour une mission, une revue d’architecture, une application métier ou

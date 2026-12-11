@@ -72,7 +72,6 @@ const active = ref('home')
 const links = [
   { label: 'Accueil', href: '#home' },
   { label: 'Profil', href: '#about' },
-  { label: 'Studio', href: '#studio' },
   { label: 'Projets', href: '#projects' },
   { label: 'Expertise', href: '#expertise' },
   { label: 'Veille', href: '#veille' },

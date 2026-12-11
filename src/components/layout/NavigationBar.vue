@@ -26,7 +26,7 @@
         <a
           href="https://github.com/ElieOko"
           target="_blank"
-          rel="noopener"
+          rel="me noopener noreferrer"
           class="github-link"
           aria-label="GitHub"
         >
@@ -56,7 +56,7 @@
       >
         {{ link.label }}
       </a>
-      <a href="https://github.com/ElieOko" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/ElieOko" target="_blank" rel="me noopener noreferrer">GitHub</a>
       <button class="nav-cta mobile-cta" @click="scrollTo('#contact')">Contact</button>
     </div>
   </nav>

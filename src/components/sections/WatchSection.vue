@@ -25,7 +25,7 @@
             <h3>{{ group.title }}</h3>
             <ul>
               <li v-for="link in group.links" :key="link.url">
-                <a :href="link.url" target="_blank" rel="noopener">
+                <a :href="link.url" target="_blank" rel="noopener noreferrer">
                   <span class="link-title">{{ link.label }}</span>
                   <span class="link-note">{{ link.note }}</span>
                   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>

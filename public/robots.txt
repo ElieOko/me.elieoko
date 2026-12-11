@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elieoko.com/sitemap.xml

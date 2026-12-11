@@ -43,7 +43,7 @@
               <a
                 :href="project.live"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
                 class="btn btn-ghost"
               >
                 Visiter le site <i class="fas fa-arrow-up-right-from-square"></i>
@@ -61,7 +61,7 @@
           <a
             href="https://github.com/ElieOko"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             class="btn btn-secondary"
           >
             <i class="fab fa-github"></i>

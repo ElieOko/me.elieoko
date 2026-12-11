@@ -2,6 +2,7 @@
   "name": "seflme",
   "version": "0.0.0",
   "private": true,
+  "homepage": "https://elieoko.com",
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"

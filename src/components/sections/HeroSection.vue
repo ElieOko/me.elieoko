@@ -1,10 +1,10 @@
 <template>
-  <section id="home" class="hero">
+  <section id="home" class="hero" itemscope itemtype="https://schema.org/Person">
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="container hero-shell">
       <article class="hero-copy">
         <p class="section-eyebrow reveal">Ingénieur logiciel · Kinshasa</p>
-        <h1 class="hero-brand reveal reveal-delay-1">
+        <h1 class="hero-brand reveal reveal-delay-1" itemprop="name">
           Elie Oko
         </h1>
         <p class="hero-role reveal reveal-delay-1">
@@ -34,7 +34,7 @@
             class="btn btn-secondary"
             href="https://github.com/ElieOko"
             target="_blank"
-            rel="noopener"
+            rel="me noopener noreferrer"
           >
             <i class="fab fa-github"></i>
             GitHub

@@ -1,0 +1,20 @@
+{
+  "name": "Elie Oko — Ingénieur logiciel",
+  "short_name": "Elie Oko",
+  "description": "Ingénieur logiciel à Kinshasa. Applications web, mobiles et systèmes métier.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0a09",
+  "theme_color": "#0b0a09",
+  "lang": "fr",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/og.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

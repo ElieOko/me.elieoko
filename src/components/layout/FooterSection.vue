@@ -18,7 +18,7 @@
       </nav>
 
       <div class="footer-social">
-        <a href="https://github.com/ElieOko" target="_blank" rel="noopener" aria-label="GitHub">
+        <a href="https://github.com/ElieOko" target="_blank" rel="me noopener noreferrer" aria-label="GitHub">
           <i class="fab fa-github"></i>
         </a>
         <a href="mailto:elieoko100@gmail.com" aria-label="Email">

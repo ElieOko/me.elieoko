@@ -18,26 +18,28 @@
             développement produit. Réponse sous 24 h.
           </p>
 
+          <address class="contact-list-wrap">
           <ul class="contact-list">
             <li>
               <span class="label">Email</span>
-              <a href="mailto:elieoko100@gmail.com">elieoko100@gmail.com</a>
+              <a href="mailto:elieoko100@gmail.com" itemprop="email">elieoko100@gmail.com</a>
             </li>
             <li>
               <span class="label">Téléphone</span>
-              <a href="tel:+243827824163">+243 827 824 163</a>
+              <a href="tel:+243827824163" itemprop="telephone">+243 827 824 163</a>
             </li>
             <li>
               <span class="label">Localisation</span>
-              <span>Kinshasa, RDC</span>
+              <span itemprop="address">Kinshasa, RDC</span>
             </li>
             <li>
               <span class="label">GitHub</span>
-              <a href="https://github.com/ElieOko" target="_blank" rel="noopener">
+              <a href="https://github.com/ElieOko" target="_blank" rel="me noopener noreferrer">
                 github.com/ElieOko
               </a>
             </li>
           </ul>
+          </address>
         </div>
 
         <form class="contact-form" @submit.prevent="submit">
@@ -137,6 +139,10 @@ const submit = async () => {
 
 .contact-intro .section-lead {
   margin-bottom: 2rem;
+}
+
+.contact-list-wrap {
+  font-style: normal;
 }
 
 .contact-list {

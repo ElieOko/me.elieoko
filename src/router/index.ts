@@ -8,6 +8,9 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: HomeView,
+      meta: {
+        title: 'Elie Oko | Ingénieur logiciel à Kinshasa — Web, mobile & systèmes métier',
+      },
     },
     {
       path: '/about',

@@ -9,6 +9,20 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.elieoko.com" }],
+      "destination": "https://elieoko.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "me-elieoko.vercel.app" }],
+      "destination": "https://elieoko.com/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/((?!robots.txt|sitemap.xml|og.jpg|site.webmanifest|favicon.ico).*)", "destination": "/index.html" }
   ]

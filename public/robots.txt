@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://me-elieoko.vercel.app/sitemap.xml
+Sitemap: https://elieoko.com/sitemap.xml

@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://me-elieoko.vercel.app'
+export const SITE_URL = 'https://elieoko.com'
 
 export const seo = {
   title: 'Elie Oko | Ingénieur logiciel à Kinshasa',
@@ -6,7 +6,7 @@ export const seo = {
   description:
     'Elie Oko, ingénieur logiciel à Kinshasa (RDC). Conception et déploiement d’applications web, mobiles et systèmes métier : Barua, LawApp, VehnixAuto, CasaNayo. Freelance, backend, Kotlin, Vue.js.',
   keywords:
-    'Elie Oko, ingénieur logiciel Kinshasa, développeur RDC, développeur Congo, Vue.js, Kotlin, Spring Boot, applications métier, LawApp, VehnixAuto, Barua, CasaNayo, freelance développeur Kinshasa',
+    'Elie Oko, elieoko.com, ingénieur logiciel Kinshasa, développeur RDC, développeur Congo, Vue.js, Kotlin, Spring Boot, applications métier, LawApp, VehnixAuto, Barua, CasaNayo, freelance développeur Kinshasa',
   author: 'Elie Oko',
   locale: 'fr_CD',
   language: 'fr',

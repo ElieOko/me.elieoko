@@ -2,7 +2,7 @@
   <section id="veille" class="section veille">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">03</span>
+        <span class="section-number">04</span>
         <p class="section-eyebrow">Veille technologique</p>
         <p>
           Une bibliothèque personnelle pour rester proche des pratiques qui
@@ -171,12 +171,6 @@ const groups: WatchGroup[] = [
 </script>
 
 <style scoped>
-.veille {
-  background:
-    linear-gradient(180deg, rgba(239, 228, 210, 0.7), rgba(247, 241, 231, 0.9)),
-    var(--paper);
-}
-
 .veille-header {
   margin-bottom: 2.7rem;
   max-width: 48rem;
@@ -191,12 +185,12 @@ const groups: WatchGroup[] = [
 .veille-group h3 {
   color: var(--accent);
   font-family: var(--font-body);
-  font-size: 0.86rem;
-  font-weight: 800;
-  letter-spacing: 0.13em;
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
   margin-bottom: 0.8rem;
-  padding-bottom: 0.6rem;
-  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--accent);
   display: inline-block;
   text-transform: uppercase;
 }
@@ -227,13 +221,13 @@ const groups: WatchGroup[] = [
 
 .link-title {
   grid-column: 1;
-  font-weight: 700;
+  font-weight: 600;
   font-size: 1rem;
 }
 
 .link-note {
   grid-column: 1;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   color: var(--muted);
 }
 

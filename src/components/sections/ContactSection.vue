@@ -2,7 +2,7 @@
   <section id="contact" class="section contact">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">04</span>
+        <span class="section-number">05</span>
         <p class="section-eyebrow">Contact</p>
         <p>
           Pour une mission, une revue d’architecture, une application métier ou
@@ -118,8 +118,9 @@ const submit = async () => {
 <style scoped>
 .contact {
   background:
-    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(180, 55, 34, 0.09), transparent 50%),
+    radial-gradient(ellipse 70% 50% at 100% 100%, rgba(212, 160, 86, 0.1), transparent 50%),
     var(--paper-elevated);
+  border-top: 1px solid var(--line);
 }
 
 .contact-panel {
@@ -155,17 +156,17 @@ const submit = async () => {
 }
 
 .contact-list .label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .contact-list a,
 .contact-list span:not(.label) {
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 1.02rem;
+  font-weight: 550;
   color: var(--ink);
 }
 
@@ -174,13 +175,12 @@ const submit = async () => {
 }
 
 .contact-form {
-  background: var(--paper-elevated);
+  background: var(--surface);
   border: 1px solid var(--line-strong);
   padding: 2rem;
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
-  box-shadow: var(--shadow);
 }
 
 .field {
@@ -191,7 +191,7 @@ const submit = async () => {
 
 .field label {
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 550;
   color: var(--ink);
 }
 
@@ -199,13 +199,19 @@ const submit = async () => {
 .field select,
 .field textarea {
   padding: 0.82rem 0.95rem;
-  border: 1.5px solid var(--line-strong);
+  border: 1px solid var(--line);
   border-radius: 0;
   font-family: var(--font-body);
   font-size: 0.95rem;
   color: var(--ink);
-  background: #fffaf1;
+  background: #120f0c;
   transition: border-color 0.2s var(--ease);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #cbbba6;
+  opacity: 1;
 }
 
 .field input:focus,

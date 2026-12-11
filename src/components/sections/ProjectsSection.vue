@@ -2,7 +2,7 @@
   <section id="projects" class="section projects">
     <div class="container editorial-grid">
       <aside class="section-aside">
-        <span class="section-number">01</span>
+        <span class="section-number">02</span>
         <p class="section-eyebrow">En production</p>
         <p>
           Une sélection de produits utilisés au quotidien, présentés comme des
@@ -53,20 +53,20 @@
         </div>
 
         <div class="projects-note">
-        <p class="section-lead">
-          D’autres réalisations (MCoreSystem, KCoreSystem, prototypes et labs)
-          complètent mon parcours — certains en production, d’autres à titre
-          expérimental ou pédagogique.
-        </p>
-        <a
-          href="https://github.com/ElieOko"
-          target="_blank"
-          rel="noopener"
-          class="btn btn-secondary"
-        >
-          <i class="fab fa-github"></i>
-          Explorer mon référentiel GitHub
-        </a>
+          <p class="section-lead">
+            D’autres réalisations (KCoreSystem, prototypes et labs) complètent
+            mon parcours — certains en production, d’autres à titre expérimental
+            ou pédagogique.
+          </p>
+          <a
+            href="https://github.com/ElieOko"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-secondary"
+          >
+            <i class="fab fa-github"></i>
+            Explorer GitHub
+          </a>
         </div>
       </div>
     </div>
@@ -128,12 +128,6 @@ const projects: Project[] = [
 </script>
 
 <style scoped>
-.projects {
-  background: linear-gradient(180deg, var(--paper-elevated), #fff6e9);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
 .projects-header {
   margin-bottom: 2.5rem;
   max-width: 48rem;
@@ -141,7 +135,7 @@ const projects: Project[] = [
 
 .project-list {
   display: grid;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
 .project {
@@ -161,10 +155,9 @@ const projects: Project[] = [
 
 .project.featured {
   grid-template-columns: 4rem 1fr minmax(120px, auto);
-  padding: 2rem 1.4rem;
-  background: var(--paper);
+  padding: 1.8rem 1.4rem;
+  background: var(--surface);
   border: 1px solid var(--line-strong);
-  box-shadow: var(--shadow);
 }
 
 .project.featured .project-name {
@@ -179,7 +172,7 @@ const projects: Project[] = [
   color: var(--accent);
   font-family: var(--font-display);
   font-size: 1.65rem;
-  font-weight: 900;
+  font-weight: 800;
   letter-spacing: -0.06em;
   line-height: 1;
 }
@@ -192,17 +185,17 @@ const projects: Project[] = [
 }
 
 .project-type {
-  font-size: 0.8rem;
-  font-weight: 800;
+  font-size: 0.78rem;
+  font-weight: 650;
   color: var(--muted);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .project-status {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
   background: var(--accent-soft);
@@ -230,10 +223,9 @@ const projects: Project[] = [
 }
 
 .project-tags span {
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 0.76rem;
+  font-weight: 550;
   color: var(--ink-soft);
-  background: rgba(255, 250, 241, 0.68);
   border: 1px solid var(--line);
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
@@ -250,8 +242,8 @@ const projects: Project[] = [
 .projects-note {
   margin-top: 2.2rem;
   padding: 1.6rem 1.8rem;
-  border-left: 4px solid var(--accent);
-  background: var(--paper);
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
   display: flex;
   align-items: center;
   justify-content: space-between;
